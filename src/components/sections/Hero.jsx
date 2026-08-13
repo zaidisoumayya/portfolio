@@ -67,7 +67,7 @@ export default function Hero() {
             <div className="relative w-full h-full rounded-[2.5rem] glass-card p-3 animate-float">
               <div className="w-full h-full rounded-[2rem] bg-black flex items-center justify-center overflow-hidden">
                 <img
-                  src="/logo.jpg"
+                  src="/portfolio/logo.jpg"
                   alt="CoderSM — Soumayya Zaidi logo"
                   className="w-full h-full object-cover"
                 />

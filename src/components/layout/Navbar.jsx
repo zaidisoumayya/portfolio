@@ -33,7 +33,7 @@ export default function Navbar() {
     >
       <nav className="section-container flex items-center justify-between">
         <a href="#home" className="flex items-center gap-2.5 text-2xl font-display font-bold text-dark dark:text-white">
-          <img src="/logo.jpg" alt="CoderSM logo" className="w-9 h-9 rounded-full object-cover ring-2 ring-primary/40" />
+          <img src="/portfolio/logo.jpg" alt="CoderSM logo" className="w-9 h-9 rounded-full object-cover ring-2 ring-primary/40" />
           Coder<span className="text-primary">SM</span>
         </a>
 

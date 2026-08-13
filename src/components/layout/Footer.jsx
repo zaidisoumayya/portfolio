@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="section-container py-12 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="text-center md:text-left">
           <a href="#home" className="flex items-center justify-center md:justify-start gap-2.5 text-2xl font-display font-bold text-dark dark:text-white">
-            <img src="/logo.jpg" alt="CoderSM logo" className="w-9 h-9 rounded-full object-cover ring-2 ring-primary/40" />
+            <img src="/portfolio/logo.jpg" alt="CoderSM logo" className="w-9 h-9 rounded-full object-cover ring-2 ring-primary/40" />
             Coder<span className="text-primary">SM</span>
           </a>
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-2 max-w-xs">

@@ -8,7 +8,7 @@ export const profile = {
   phone: '+212 652 45 69 29',
   whatsapp: 'https://wa.me/212652456929',
   linkedin: 'https://www.linkedin.com/in/soumayya-zaidi',
-  github: 'https://zaidisoumayya.github.io',
+  github:   'https://github.com/zaidisoumayya',
   instagram: 'https://instagram.com/coder.sm.dev',
   intro:
     "Jeune développeuse web passionnée, actuellement en formation Développement Digital – Full Stack. J'aime transformer des idées simples en interfaces propres, rapides et agréables à utiliser.",
@@ -64,16 +64,16 @@ export const projects = [
     title: 'Horaires de Prière — API Maroc',
     description:
       'Application React qui affiche les horaires de prière des villes du Maroc en temps réel grâce à une API externe.',
-    image: "/images/prayer.png" ,
+    image: "/portfolio/images/prayer.png" ,
     tech: ['React', 'API', 'CSS3'],
     live: '#',
-    github: 'zaidisoumayya.github.io/Prayer/',
+    github: '',
   },
   {
     title: 'Enterprise Contract & Risk Management System (ECRM)',
     description:
       'Plateforme complète de gestion des contrats et des risques : évaluation des risques, workflows d\'approbation, conformité et tableaux de bord par rôle avec notifications en temps réel.',
-    image: "/images/ecrm.png" ,
+    image: "/portfolio/images/ecrm.png" ,
     tech: ['React', 'Laravel', 'MySQL', 'REST API', 'Tailwind CSS'],
     live: '#',
     github: '#',
@@ -82,7 +82,7 @@ export const projects = [
     title: 'Dental Clinic Website',
     description:
       'Site web moderne pour une clinique dentaire avec présentation des services, formulaire de prise de rendez-vous en ligne et design rassurant qui inspire confiance.',
-    image: '/images/dental.png',
+    image: '/portfolio/images/dental.png',
     tech: ['React', 'Tailwind CSS', 'Framer Motion'],
     live: '#',
     github: '#',
@@ -91,7 +91,7 @@ export const projects = [
     title: 'Clinic ERP',
     description:
       "Système ERP interne pour la gestion d'une clinique : patients, rendez-vous, facturation et planning du personnel, avec un panneau d'administration sécurisé par rôle.",
-    image: "/images/ecrm.png" ,
+    image: "/portfolio/images/ecrm.png" ,
     tech: ['Laravel', 'MySQL', 'Bootstrap', 'REST API'],
     live: '#',
     github: '#',
@@ -100,7 +100,7 @@ export const projects = [
     title: 'Pastry Shop Website',
     description:
       'Vitrine élégante façon e-commerce pour une pâtisserie artisanale, avec catalogue de produits, panier d\'achat et micro-interactions soignées.',
-    image: "/images/patasre.jpeg" ,
+    image: "/portfolio/images/patasre.jpeg" ,
     tech: ['React', 'JavaScript', 'CSS3'],
     live: '#',
     github: '#',
